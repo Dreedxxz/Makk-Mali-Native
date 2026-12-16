@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#screenshots">Screenshots</a> | <a href="#features">Features</a> | <a href="#requirements">Requirements</a> | <a href="#download">Download</a> | <a href="#install">Install</a> | <a href="#changelog">Changelog</a> | <a href="#credits">Credits</a>
+  <a href="#screenshots">Screenshots</a> | <a href="#features">Features</a> | <a href="#performance-optimizations">Performance</a> | <a href="#requirements">Requirements</a> | <a href="#download">Download</a> | <a href="#install">Install</a> | <a href="#changelog">Changelog</a> | <a href="#credits">Credits</a>
 </p>
 
 ## Screenshots
@@ -41,11 +41,30 @@
 - 9 HUD styles including Nothing Dot, with original FPS and frame-generation FPS
 - 12 on-screen controller styles (shape-based, not just recolors)
 - Console startup animation with sound, and low-latency UI sounds
-- Per-game benchmark: estimated FPS range, recommended cap, resolution, driver, and heat risk before you play
+- Per-game benchmark: real measured FPS from your gameplay on this device (average, 1% low, peak), estimates capped at each game's native frame pacing (Jump Force 30 FPS native, frame generation shown separately)
 - Makk Benchmark with CPU, memory, and a 15-second FPS render test
 - Fast game build and fast shader preparation
 - 200-game catalog, including Jump Force, World War Z (experimental), and Tomb Raider: Definitive Edition
 - Lossless Scaling frame generation support (bring your own Lossless.dll)
+
+## Performance optimizations
+
+Makk Mali Native is not an emulator: each game's ARM64 code is rewritten to run natively on the phone CPU, its graphics are replayed on Vulkan, and its shaders are translated and prepared on the device. On top of that, this MediaTek edition adds:
+
+- **MediaTek preset** — chip-tier detection for Dimensity / Helio devices, applying conservative stable defaults matched to your Mali GPU tier
+- **Mali texture compression** — reduces texture bandwidth on Mali GPUs
+- **Shader cache** — fewer shader recompiles and less stutter after the first run
+- **Thermal guard** — holds a steady frame rate while the phone is hot instead of oscillating
+- **System Mali driver** — uses your device's built-in Mali Vulkan driver (Turnip is Adreno-only and does not apply here)
+- **Fast shader preparation OFF by default** — gentler first-run compile load on Mali; can be enabled in Settings
+- **RAM saver** — on by default on 8 GB RAM and below
+- **Per-game stable defaults** — heavy games default to conservative stable settings; Jump Force runs at its native 30 FPS pacing
+- **Generic ARMv8 tuning** — safe across MediaTek generations
+- **Measured-FPS benchmark** — real FPS measured from your gameplay on this device (average, 1% low, peak), with estimates capped at each game's native frame pacing; frame generation is shown separately (for example 30→60 FG), never as native FPS
+- **Frame generation support** — Lossless Scaling frame generation with your own `Lossless.dll` (not bundled)
+- **Smooth browsing** — console home with cached HD background art, low-latency UI sounds, and lightweight HUD overlays that cost nothing when off
+
+Performance depends on the game, device, driver, and heat. No FPS or temperature is guaranteed. World War Z support is experimental. Your own game dumps, updates, keys, and firmware are required; none are included.
 
 ## Requirements
 
