@@ -1,8 +1,22 @@
-![Makk Mali Native](images/banner.svg)
+<p align="center">
+  <img src="images/banner.svg" alt="Makk Mali Native banner" width="100%">
+</p>
 
-# Makk Mali Native
+<h1 align="center">Makk Mali Native</h1>
 
-A console-style edition of Peanuts Native, optimized for MediaTek / Mali devices.
+<p align="center">
+  A console-style edition of Peanuts Native, optimized for MediaTek / Mali devices.
+</p>
+
+<p align="center">
+  <img alt="release 0.2.2.24" src="https://img.shields.io/badge/release-0.2.2.24-00bedc">
+  <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue">
+  <img alt="platform" src="https://img.shields.io/badge/platform-Android-green">
+</p>
+
+<p align="center">
+  <a href="#screenshots">Screenshots</a> | <a href="#features">Features</a> | <a href="#requirements">Requirements</a> | <a href="#download">Download</a> | <a href="#install">Install</a> | <a href="#changelog">Changelog</a> | <a href="#credits">Credits</a>
+</p>
 
 ## Screenshots
 
