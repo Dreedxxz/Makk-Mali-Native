@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" alt="Makk Mali Native banner" width="100%">
+  <img src="images/home-rdr.png" alt="Makk Mali Native banner" width="100%">
 </p>
 
 <h1 align="center">Makk Mali Native</h1>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="release 0.2.2.38" src="https://img.shields.io/badge/release-0.2.2.38-00bedc">
+  <img alt="release v1" src="https://img.shields.io/badge/release-v1-00bedc">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue">
   <img alt="platform" src="https://img.shields.io/badge/platform-Android-green">
 </p>
@@ -234,17 +234,17 @@ Also available as [GAMES.md](GAMES.md).
 
 ## Screenshots
 
-| Home | Game details |
+| Home | Controller themes |
 |---|---|
-| ![Home](images/home.svg) | ![Details](images/details.svg) |
+| ![Home](images/home-rdr.png) | ![Controller themes](images/controller-themes.png) |
 
-| Gameplay HUD | Themes |
+| Makk Liquid Glass | Makk Gaming Theme |
 |---|---|
-| ![HUD](images/gameplay-hud.svg) | ![Themes](images/themes.svg) |
+| ![Makk Liquid Glass](images/makk-liquid-glass.png) | ![Makk Gaming Theme](images/makk-gaming-theme.png) |
 
-| Benchmark | Controller styles |
+| Fonts | Graphics performance |
 |---|---|
-| ![Benchmark](images/benchmark.svg) | ![Controller](images/controller.svg) |
+| ![Fonts](images/fonts.png) | ![Graphics performance](images/graphics-snapdragon.png) |
 
 ## Features
 
@@ -271,7 +271,8 @@ Makk Mali Native is not an emulator: each game's ARM64 code is rewritten to run 
 - **Shader cache** — fewer shader recompiles and less stutter after the first run
 - **Thermal guard** — holds a steady frame rate while the phone is hot instead of oscillating
 - **System Mali driver** — uses your device's built-in Mali Vulkan driver (Turnip is Adreno-only and does not apply here)
-- **Fast shader preparation OFF by default** — gentler first-run compile load on Mali; can be enabled in Settings
+- **Mali TBDR tuning and Anti-OOM guard** — tile-based-rendering-friendly barriers and file-backed shader pools for 6–8 GB MediaTek phones, inspired by Valhall Native research with an equivalent implementation
+- **Fast shader preparation** — ON by default on Dimensity 7000 and above, OFF by default on Helio / low-tier devices for memory safety
 - **RAM saver** — on by default on 8 GB RAM and below
 - **Per-game stable defaults** — heavy games default to conservative stable settings; Jump Force runs at its native 30 FPS pacing
 - **Generic ARMv8 tuning** — safe across MediaTek generations
@@ -295,7 +296,7 @@ See [GAMES.md](GAMES.md) for the full list of all 200 games in the catalog, with
 
 ## Download
 
-Get the latest APK from the [Releases](../../releases) page.
+Download **[Makk Mali Native v1](../../releases/tag/v1)** — `Makk_Mali_Native_v1.apk`.
 
 ## Install
 
