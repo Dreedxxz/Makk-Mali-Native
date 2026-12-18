@@ -253,6 +253,7 @@ Also available as [GAMES.md](GAMES.md).
 ## Features
 
 - PS5-style console home: squircle game icons, animated HD background art, Play / Details buttons, live clock, profile avatar, Wi-Fi / mobile data indicator
+- **Consistent title logos + stronger PS5 left dim**: every title logo is trimmed of transparent padding and sized evenly (27 tiny logos fixed, Demon Slayer 2 about 2.4x larger), and the left dark gradient is deeper and smoother even on bright artwork while the centre and right stay sharp and vibrant
 - **PS5 hub background art for all 200 games**: full, sharp and vibrant art with no square edges, a smooth dark gradient on the left like the PS5 console Home, and all 200 background artworks and title logos re-encoded ultra HD from their original sources
 - **Hold a game icon** for **Game settings** and **Rearrange**: icons jiggle, drag one and every icon in between slides aside, the row auto-scrolls at the screen edges, and your order is saved across restarts (controller: Y for the menu, D-pad left/right to move)
 - Auto HD background and game details (description and story) fetched by title name and cached for offline use
@@ -277,7 +278,7 @@ Makk Mali Native is not an emulator: each game's ARM64 code is rewritten to run 
 - **Shader cache** — fewer shader recompiles and less stutter after the first run
 - **Thermal guard** — holds a steady frame rate while the phone is hot instead of oscillating
 - **System Mali driver** — uses your device's built-in Mali Vulkan driver (Turnip is Adreno-only and does not apply here)
-- **Mali TBDR tuning and Anti-OOM guard** — tile-based-rendering-friendly barriers and file-backed shader pools for 6–8 GB MediaTek phones, inspired by Valhall Native research with an equivalent implementation
+- **Mali TBDR tuning and Anti-OOM guard** — tile-based-rendering-friendly barriers and file-backed shader pools for 6–8 GB MediaTek phones
 - **Fast shader preparation** — ON by default on Dimensity 7000 and above, OFF by default on Helio / low-tier devices for memory safety
 - **RAM saver** — on by default on 8 GB RAM and below
 - **Per-game stable defaults** — heavy games default to conservative stable settings; Jump Force runs at its native 30 FPS pacing
